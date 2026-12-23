@@ -1,3 +1,4 @@
+
 # 🛡️ REMOVEADBLOCK PRO
 
 **🌐 [English version](README.en.md)** · Extension chặn quảng cáo tàng hình đa lớp — không chỉ YouTube, mà mọi trang web
