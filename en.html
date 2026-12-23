@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="REMOVEADBLOCK PRO - a multi-layer ad-blocking extension for Chrome, Edge and Brave.">
+  <title>REMOVEADBLOCK PRO</title>
+  <style>
+    :root{--bg:#070d17;--panel:#0d1726;--line:#1d3552;--text:#edf5ff;--muted:#9fb3cb;--cyan:#00e6f5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 50% -10%,#12304e 0,#07111f 38%,#050913 100%);color:var(--text)}
+    a{color:#62cdf7;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:22px}
+    nav{display:flex;justify-content:flex-end;gap:9px;margin-bottom:10px}.nav-link,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#0b1728;color:var(--text);font-weight:700}
+    .nav-link:hover,.btn:hover{text-decoration:none;border-color:#3e87a9}.btn-primary{background:linear-gradient(135deg,#00dce8,#168cff);border:0;color:#03101b}.btn-secondary{background:#10243b}
+    header{text-align:center;padding:32px 12px 20px}.brand-row{display:flex;align-items:center;justify-content:center;gap:14px}.brand-row img{width:92px;height:92px}.title{font-size:clamp(34px,7vw,58px);letter-spacing:1.5px;margin:0;text-align:left}.title span{display:block;font-size:14px;letter-spacing:5px;color:var(--cyan);margin-top:4px}.subtitle{max-width:760px;margin:16px auto;color:var(--muted);font-size:18px;line-height:1.6}
+    .badges{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:16px}.badge{font-size:13px;padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:#10243b}.badge.green{border-color:#24745f;color:#70e5b9}.badge.red{border-color:#803947;color:#ff9caa}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);align-items:center;gap:26px;margin-top:30px}.hero-card{background:linear-gradient(145deg,#0e1b2c,#091421);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left}.hero-card h2{margin:6px 0 12px}.hero-card p{color:var(--muted);line-height:1.65}.popup-preview{text-align:center}.popup-preview img{width:280px;border:0}
+    section{margin:32px 0}h2.section-title{border-bottom:1px solid var(--line);padding-bottom:10px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#0e1a29,#09131f);border:1px solid var(--line);border-radius:13px;padding:17px}.card h3{margin:4px 0 8px;font-size:17px}.card p{color:var(--muted);line-height:1.55;margin:0}.card strong{color:var(--cyan)}
+    .zapper{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mode{border:1px solid var(--line);border-radius:12px;padding:16px;background:#091522}.mode .glyph{font-size:26px}.mode h3{margin:8px 0}.mode p{color:var(--muted);line-height:1.55}
+    .architecture{overflow-x:auto}.architecture table{width:100%;border-collapse:collapse}.architecture th,.architecture td{border:1px solid var(--line);padding:10px;text-align:left}.architecture th{background:#10243b}.architecture td:last-child{color:var(--muted)}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{counter-increment:step;position:relative;border:1px solid var(--line);border-radius:12px;padding:20px 16px 16px 58px;background:#091522}.step:before{content:counter(step);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--cyan);color:#04101a;font-weight:900}
+    .warning{border-left:4px solid #ffd166;background:#241d09;padding:14px;line-height:1.6}.footer{text-align:center;color:var(--muted);padding:30px 0}.footer a{font-weight:bold}
+    @media(max-width:820px){.hero-grid,.grid,.zapper,.steps{grid-template-columns:1fr}.brand-row{flex-direction:column}.title{text-align:center}.wrap{padding:14px}.actions{flex-direction:column}.btn{width:100%}nav{justify-content:center}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="Language"><a class="nav-link" href="index.html">Tiếng Việt</a><a class="nav-link" href="README.en.md">GitHub README</a></nav>
+    <header>
+      <div class="brand-row">
+        <img src="icon128.png" alt="REMOVEADBLOCK PRO icon">
+        <h1 class="title">REMOVEADBLOCK PRO<span>STEALTH AD-BLOCK ENGINE</span></h1>
+      </div>
+      <p class="subtitle">A Manifest V3 extension that blocks video, banner, popup and deceptive ads across Chrome, Edge and Brave — with manual element control and per-site learning.</p>
+      <div class="badges"><span class="badge green">Version 14.9.102</span><span class="badge">Manifest V3</span><span class="badge">Chrome / Edge / Brave</span><span class="badge red">Developer Mode</span></div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://raw.githubusercontent.com/kcydvn-a11y/REMOVEADBLOCK-PRO/main/REMOVEADBLOCK%20PRO.zip">⬇️ Download source ZIP</a>
+        <a class="btn btn-secondary" href="https://github.com/kcydvn-a11y/REMOVEADBLOCK-PRO">📦 GitHub Repository</a>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-card">
+          <h2>Automatic blocking — precise manual control</h2>
+          <p>Network rules, cosmetic CSS, structural heuristics, YouTube Main World integration and popup/click-hijack guards work together. If an ad slips through, Element Zapper destroys it, selects individual layers or protects real content.</p>
+          <p><strong>Aggressive mode</strong> is off by default and open tabs should be reloaded after enabling it.</p>
+        </div>
+        <div class="popup-preview"><img src="icon128.png" alt="REMOVEADBLOCK PRO icon"></div>
+      </div>
+    </header>
+
+    <section><h2 class="section-title">✨ Core features</h2><div class="grid">
+      <div class="card"><h3>Ad blocking</h3><p>Block banners, native/popup ads and video ads using network rules and page scripts.</p></div>
+      <div class="card"><h3>Click-hijack protection</h3><p>Detect click-tokens, transparent overlays, redirects and popunders at the tab level.</p></div>
+      <div class="card"><h3>Phishing guard</h3><p>Homograph/punycode detection, fuzzy brand matching and financial-scam content checks.</p></div>
+      <div class="card"><h3>Element Zapper</h3><p>Destroy elements, select individual stacked layers or permanently protect real content by site.</p></div>
+      <div class="card"><h3>Pause & exclude</h3><p>Pause every blocking layer on the current tab or exclude an entire domain.</p></div>
+      <div class="card"><h3>Export / import</h3><p>Keep destroyed elements, cleaned layers, protections and learned patterns in one mergeable JSON file.</p></div>
+    </div></section>
+
+    <section><h2 class="section-title">🎯 Element Zapper</h2><div class="zapper">
+      <div class="mode"><div class="glyph">🔴</div><h3>Left-click — Destroy</h3><p>Remove the ad element and remember it for that site.</p></div>
+      <div class="mode"><div class="glyph">🔵</div><h3>Right-click — Pick layers</h3><p>Inspect stacked layers, preview real HTML and select exactly what to remove.</p></div>
+      <div class="mode"><div class="glyph">🟢</div><h3>Alt+Ctrl+Right-click</h3><p>Protect real content from heuristic/Zapper rules on that site.</p></div>
+    </div></section>
+
+    <section><h2 class="section-title">🧱 Multi-layer architecture</h2><div class="architecture"><table>
+      <thead><tr><th>Layer</th><th>Mechanism</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>YouTube Main World / JSON proxy</td><td>Intervene in player data and ad markers.</td></tr>
+        <tr><td>2</td><td>declarativeNetRequest</td><td>Block domains from EasyList and local rules.</td></tr>
+        <tr><td>3</td><td>Cosmetic CSS</td><td>Hide common ad class/id selectors quickly.</td></tr>
+        <tr><td>4</td><td>Structural heuristics</td><td>Infer ads from labels, IAB sizes and geometry.</td></tr>
+        <tr><td>5</td><td>Element Zapper</td><td>Destroy, pick layers or protect content per site.</td></tr>
+        <tr><td>6</td><td>Brand-Guard</td><td>Fuzzy matching, homographs and punycode.</td></tr>
+        <tr><td>7</td><td>Popup & click guard</td><td>Catch popunders, redirects and click-hijacking.</td></tr>
+        <tr><td>8</td><td>Anti-detection</td><td>Disguise browser APIs and hidden-element dimensions.</td></tr>
+      </tbody>
+    </table></div></section>
+
+    <section><h2 class="section-title">📥 Install on Chrome / Edge / Brave</h2><div class="steps">
+      <div class="step">Download the ZIP or clone the repository, then extract it.</div>
+      <div class="step">Open <code>chrome://extensions</code> or <code>edge://extensions</code> and enable Developer Mode.</div>
+      <div class="step">Click <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>. Reload the extension after updates.</div>
+    </div></section>
+
+    <section><div class="warning"><strong>Security notice:</strong> this extension modifies web pages and disguises browser APIs. Install only from the official repository, review source changes and do not add an unverified build.</div></section>
+
+    <div class="footer">
+      Author: <strong>Thái Thông</strong> · <a href="mailto:ThaiThongsj@gmail.com">ThaiThongsj@gmail.com</a><br>
+      Vietcombank <strong>9898661918</strong> — NGUYỄN NGỌC THÁI THÔNG
+    </div>
+  </div>
+</body>
+</html>
